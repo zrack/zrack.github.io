@@ -64,6 +64,7 @@ a.writing-item{transition:background .2s,box-shadow .2s}a.writing-item:hover,a.w
 /* Atlas route hero */
 .hero{position:relative;isolation:isolate;overflow:hidden;min-height:388px;grid-template-columns:minmax(0,3fr) minmax(250px,1fr)}.hero-main{z-index:2;padding:53px 55px 48px 0}.hero-side{position:relative;z-index:2;padding:38px 0 39px 38px}.hero-side .side-note{max-width:250px;margin:auto 0 0;padding-left:17px;border-left:1px solid var(--rule)}.hero-route{position:absolute;z-index:1;inset:0;pointer-events:none}.route-line{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.route-line path{fill:none;stroke:var(--teal);stroke-width:1}.route-stop{position:absolute;color:var(--teal);font:600 9px/1.35 monospace;letter-spacing:.08em;text-transform:uppercase}.route-stop-1{left:45%;top:47%}.route-stop-2{left:67%;top:41%}.route-stop-3{left:84%;top:20%}.route-compass{width:112px;height:112px}.route-compass:before,.route-compass:after{top:8px;height:94px}.route-compass .north{left:50%;transform:translateX(-50%)}.route-compass .needle{left:47px;top:12px;border-left-width:8px;border-right-width:8px;border-bottom-width:44px;transform-origin:8px 45px}@media(max-width:900px){.hero-route{display:none}}
 .home-folder { grid-column: span 2; padding: 0; background: rgb(57 122 116 / 5%); }
+#spec-anchored-evolutionary-development { min-height: 245px; }
 .home-folder summary { position: relative; min-height: 205px; padding: 24px 24px 45px 92px; cursor: pointer; list-style: none; }
 .home-folder summary::-webkit-details-marker { display: none; }
 .home-folder summary:hover, .home-folder summary:focus-visible { background: rgb(255 255 255 / 39%); outline: 2px solid var(--teal); outline-offset: -2px; }
@@ -139,11 +140,17 @@ a.writing-item{transition:background .2s,box-shadow .2s}a.writing-item:hover,a.w
 <a class="place" href="https://github.com/zrack/tidewindow" target="_blank" rel="noreferrer"><i class="symbol s6"></i><div class="coord">Littoral 06</div><h3>Tide Window</h3><p>Local tide timing translated into practical windows for a day on the coast.</p><span class="go">○ &nbsp;VIEW REPOSITORY ↗</span></a>
 <a class="place" href="https://github.com/zrack/replaycase" target="_blank" rel="noreferrer"><i class="symbol s8"></i><div class="coord">Replay 08</div><h3>ReplayCase</h3><p>Local-first telemetry capture, replay, incident analysis, and verifiable evidence export for UDP and serial links.</p><span class="go">● &nbsp;VIEW REPOSITORY ↗</span></a>
 <a class="place" id="power-aware-scheduler" href="https://github.com/zrack/power-aware-ai-workload-scheduler" target="_blank" rel="noreferrer"><i class="symbol s14"></i><div class="coord">Grid 14</div><h3>Power-Aware AI Workload Scheduler</h3><p>A local scheduling demonstrator that fits flexible AI work inside power, cooling, and deadline constraints.</p><span class="go">○ &nbsp;PRIVATE REPO · ACCESS RESTRICTED ↗</span></a>
-<a class="place held" id="changeproof" href="https://github.com/zrack/changeproof" target="_blank" rel="noreferrer"><i class="symbol s15"></i><div class="coord">Held 15</div><h3>ChangeProof</h3><p>A tested local workflow for turning a subcontractor change event into a source-cited, human-reviewed packet.</p><span class="go">◌ &nbsp;TESTED · HELD · PRIVATE REPO ↗</span></a>
+<a class="place" id="spec-anchored-evolutionary-development" href="https://github.com/zrack/spec-anchored-evolutionary-development" target="_blank" rel="noreferrer">
+  <img class="symbol project-art" src="spec-evolution.svg" alt="" width="53" height="53">
+  <div class="coord">Method 15</div>
+  <h3>Spec-Anchored Evolutionary Development</h3>
+  <p>A standalone methodology for evolving software through versioned specifications, risk-proportional rigor, and evidence-bounded release decisions.</p>
+  <span class="go">● &nbsp;VIEW REPOSITORY</span>
+</a>
 <details class="place home-folder" id="misc">
   <summary>
     <i class="symbol folder-symbol" aria-hidden="true"></i>
-    <div class="coord">Collection / 7 projects</div>
+    <div class="coord">Collection / 5 projects</div>
     <h3>Misc</h3>
     <p>Home systems, developer tools, methods, and experiments.</p>
     <span class="folder-toggle"><span class="folder-closed">Open folder +</span><span class="folder-open">Close folder −</span></span>
@@ -159,11 +166,6 @@ a.writing-item{transition:background .2s,box-shadow .2s}a.writing-item:hover,a.w
       <p>A resilient home network built from spare gear, OpenWrt, MQTT, and guarded automation.</p>
       <span>View repository</span>
     </a>
-    <a id="misc-feels" href="https://github.com/zrack/feels" target="_blank" rel="noreferrer">
-      <h4>Feels</h4>
-      <p>A living repository that exists only to track and celebrate its own collective emotional state. Contribute your feels.</p>
-      <span>View repository</span>
-    </a>
     <a id="misc-futures-expense-tracker" href="https://github.com/zrack/futures-expense-tracker" target="_blank" rel="noreferrer">
       <h4>Futures Expense Tracker</h4>
       <p>tracking expenses for prop trading futures</p>
@@ -174,15 +176,10 @@ a.writing-item{transition:background .2s,box-shadow .2s}a.writing-item:hover,a.w
       <p>Less terminal noise in your coding agent context. A zero-dependency Rust command wrapper for test logs, Git diffs, and search output.</p>
       <span>View repository</span>
     </a>
-    <a id="misc-spec-anchored-evolutionary-development" href="https://github.com/zrack/spec-anchored-evolutionary-development" target="_blank" rel="noreferrer">
-      <h4>Spec-Anchored Evolutionary Development</h4>
-      <p>A standalone methodology for evolving software through versioned specifications, risk-proportional rigor, and evidence-bounded release decisions.</p>
-      <span>View repository</span>
-    </a>
-    <a id="misc-zrack-github-io" href="https://github.com/zrack/zrack.github.io" target="_blank" rel="noreferrer">
-      <h4>Wall of Maybe</h4>
-      <p>Wall of Maybe — projects, writing, and experiments by Scott Zeitner</p>
-      <span>View repository</span>
+    <a id="changeproof" href="https://github.com/zrack/changeproof" target="_blank" rel="noreferrer">
+      <h4>ChangeProof</h4>
+      <p>A tested local workflow for turning a subcontractor change event into a source-cited, human-reviewed packet.</p>
+      <span>Tested · held · private repo</span>
     </a>
   </div>
 </details>
