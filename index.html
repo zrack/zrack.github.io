@@ -32,7 +32,7 @@ a.writing-item{transition:background .2s,box-shadow .2s}a.writing-item:hover,a.w
 .map { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .place { min-height: 205px; padding: 24px 18px 23px 92px; }
 .place:nth-child(4n), .place:last-child { border-right: 0; }
-.place:nth-last-child(-n + 2) { border-bottom: 0; }
+.place:nth-last-child(-n + 4) { border-bottom: 0; }
 .foundry-place { grid-column: auto; min-height: 205px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 .place.held { background: rgba(180,103,75,.06); }
 .place.held .coord, .place.held .go { color: var(--rust); }
@@ -43,11 +43,10 @@ a.writing-item{transition:background .2s,box-shadow .2s}a.writing-item:hover,a.w
 .go { right: 14px; bottom: 14px; font-size: 8px; }
 .symbol { left: 20px; top: 58px; }
 .project-art { border: 0; border-radius: 4px; }
-.place-wide { grid-column: span 2; }
 @media (max-width: 1180px) {
   .map { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .place:nth-child(2n) { border-right: 0; }
-  .place-wide { grid-column: auto; }
+  .place:nth-last-child(3), .place:nth-last-child(4) { border-bottom: 1px solid var(--rule); }
 }
 @media (max-width: 600px) {
   .map { grid-template-columns: minmax(0, 1fr); }
@@ -93,19 +92,33 @@ a.writing-item{transition:background .2s,box-shadow .2s}a.writing-item:hover,a.w
 <a class="place" id="power-aware-scheduler" href="https://github.com/zrack/power-aware-ai-workload-scheduler" target="_blank" rel="noreferrer"><i class="symbol s14"></i><div class="coord">Grid 14</div><h3>Power-Aware AI Workload Scheduler</h3><p>A local scheduling demonstrator that fits flexible AI work inside power, cooling, and deadline constraints.</p><span class="go">○ &nbsp;PRIVATE REPO · ACCESS RESTRICTED ↗</span></a>
 <a class="place held" id="changeproof" href="https://github.com/zrack/changeproof" target="_blank" rel="noreferrer"><i class="symbol s15"></i><div class="coord">Held 15</div><h3>ChangeProof</h3><p>A tested local workflow for turning a subcontractor change event into a source-cited, human-reviewed packet.</p><span class="go">◌ &nbsp;TESTED · HELD · PRIVATE REPO ↗</span></a>
 <a class="place" id="prebuild" href="https://prebuild.zrack.chatgpt.site/" target="_blank" rel="noreferrer"><i class="symbol s16"></i><div class="coord">Supply 16</div><h3>PreBuild</h3><p>A receipt-bound DFW housing-supply view that turns authorization data into an analyst-ready picture of incoming residential supply.</p><span class="go">○ &nbsp;VISIT WEBSITE · PROTOTYPE ↗</span></a>
-<a class="place place-wide" id="c4-architect-mcp" href="https://github.com/zrack/c4-architect-mcp" target="_blank" rel="noreferrer">
+<a class="place" id="c4-architect-mcp" href="https://github.com/zrack/c4-architect-mcp" target="_blank" rel="noreferrer">
   <img class="symbol project-art" src="c4-architect.svg" alt="" width="53" height="53">
   <div class="coord">Architecture 17</div>
   <h3>C4 Architect MCP</h3>
   <p>A local MCP server that maps TypeScript and TSX codebases into interactive C4 diagrams with links to the source.</p>
   <span class="go">● &nbsp;VIEW REPOSITORY ↗</span>
 </a>
-<a class="place place-wide" id="security-audit-skill" href="https://github.com/zrack/security-audit-skill" target="_blank" rel="noreferrer">
+<a class="place" id="security-audit-skill" href="https://github.com/zrack/security-audit-skill" target="_blank" rel="noreferrer">
   <img class="symbol project-art" src="security-audit.svg" alt="" width="53" height="53">
   <div class="coord">Review 18</div>
   <h3>Security Audit Skill</h3>
   <p>A security review skill for Claude Code and Codex that ties findings to evidence and shows what the review covered.</p>
   <span class="go">● &nbsp;VIEW REPOSITORY ↗</span>
+</a>
+<a class="place" id="rulepin-harness" href="https://github.com/zrack/rulepin-harness" target="_blank" rel="noreferrer">
+  <img class="symbol project-art" src="rulepin-harness.svg" alt="" width="53" height="53">
+  <div class="coord">Rules 19</div>
+  <h3>RulePin Harness</h3>
+  <p>Checks whether an app still follows its business rules and saves mismatches as reproducible cases you can replay.</p>
+  <span class="go">● &nbsp;VIEW REPOSITORY</span>
+</a>
+<a class="place" id="workforce-intelligence" href="https://workforce-scenario-intelligence-phi.vercel.app/" target="_blank" rel="noreferrer">
+  <img class="symbol project-art" src="workforce-intelligence.svg" alt="" width="53" height="53">
+  <div class="coord">Workforce 20</div>
+  <h3>Workforce Intelligence</h3>
+  <p>An interactive US workforce atlas for exploring occupations, employment, pay, and hiring demand through source-linked data.</p>
+  <span class="go">● &nbsp;VISIT WEBSITE</span>
 </a>
 </div></section>
 <section class="writing-section"><div class="atlas-head"><h2>Writings, articles &amp; books</h2><div class="key">SEPARATE SHELF &nbsp; · &nbsp; INDEX GROWING</div></div><div class="writing-strip"><a class="writing-item featured-writing book-writing" href="https://github.com/zrack/beyond-the-front-contract" target="_blank" rel="noreferrer" aria-label="Open the private repository for Beyond the Front Contract"><img class="book-cover" src="book-cover.jpg" alt="Cover of Beyond the Front Contract" width="600" height="900"><p>At the publishers</p><h3>Beyond the Front Contract</h3><span>Rolls, Basis, Carry, and the Hidden Mechanics of Futures Trading.</span><b>Private repo · access restricted ↗</b></a><a class="writing-item featured-writing book-writing" href="https://github.com/zrack/the-composable-architect" target="_blank" rel="noreferrer" aria-label="Open the private repository for The Composable Architect"><img class="book-cover" src="composable-architect-cover.png" alt="Cover of The Composable Architect" width="120" height="180"><p>Completed</p><h3>The Composable Architect</h3><span>How to Compose Enterprise Architecture Frameworks, Govern Their Seams, and Learn from Runtime Evidence.</span><b>Private repo · access restricted ↗</b></a><a class="writing-item featured-writing book-writing" href="https://github.com/zrack/the-capability-portfolio" target="_blank" rel="noreferrer" aria-label="Open the private repository for The Capability Portfolio"><img class="book-cover" src="capability-portfolio-cover.png" alt="Cover of The Capability Portfolio" width="1024" height="1536"><p>In progress</p><h3>The Capability Portfolio</h3><span>How to Turn Business Capabilities into Decisions, Change, and Measurable Results.</span><b>Private repo · access restricted ↗</b></a><a class="writing-item" href="https://medium.com/@scottzeitner" target="_blank" rel="noreferrer" aria-label="Read Scott Zeitner's articles on Medium"><p>Periodical index</p><h3>Articles</h3><span>Short-form thinking on strategy, tools, markets, and the work of making.</span><b>Read on Medium</b></a><article class="writing-item"><p>Field notes</p><h3>Writings</h3><span>Observations, essays, and useful ideas that don’t need to become software.</span><b>Index forthcoming</b></article></div></section>
