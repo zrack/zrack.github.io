@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Wall of Maybe · Field notes</title><link>https://wallofmaybe.com/field-notes/</link>
+<atom:link href="https://wallofmaybe.com/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Scott Zeitner’s experiments, questions and observations.</description><language>en-us</language>
+<item><title>Could I replay a Wi-Fi outage?</title><link>https://wallofmaybe.com/field-notes/replaying-a-wifi-outage/</link><guid isPermaLink="true">https://wallofmaybe.com/field-notes/replaying-a-wifi-outage/</guid>
+<pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+<category>House as Code</category><category>ReplayCase</category>
+<description>&lt;p&gt;Suppose the Wi-Fi goes out for thirty seconds. By the time I get around to looking at it, it’s working again.&lt;/p&gt;
+&lt;p&gt;I’d simulate an outage and see what House as Code recorded. If there’s enough detail for ReplayCase to play those thirty seconds back, I could change the monitoring software and see whether it caught the problem this time.&lt;/p&gt;
+</description></item>
+<item><title>Why start Node 104 times?</title><link>https://wallofmaybe.com/field-notes/why-start-node-104-times/</link><guid isPermaLink="true">https://wallofmaybe.com/field-notes/why-start-node-104-times/</guid>
+<pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+<category>RulePin Harness</category>
+<description>&lt;p&gt;It took 13.892 seconds to get the Bend 2 model’s answers to 104 cancellation cases in one run. How much of that time went to starting a fresh copy of Node for every case?&lt;/p&gt;
+&lt;p&gt;I’d run the same cases again, first the way we did it and then with one process for the whole batch. Before comparing the times, I’d check that I got the same 104 answers.&lt;/p&gt;
+</description></item>
+</channel></rss>
