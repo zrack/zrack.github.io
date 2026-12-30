@@ -4,6 +4,31 @@
 <title>Wall of Maybe · Field notes</title><link>https://wallofmaybe.com/field-notes/</link>
 <atom:link href="https://wallofmaybe.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Scott Zeitner’s experiments, questions and observations.</description><language>en-us</language>
+<item><title>When an open finding is the right answer</title><link>https://wallofmaybe.com/field-notes/when-an-open-finding-is-right/</link><guid isPermaLink="true">https://wallofmaybe.com/field-notes/when-an-open-finding-is-right/</guid>
+<pubDate>Wed, 30 Dec 2026 17:58:55 GMT</pubDate>
+<category>Agent Delegation Control Plane</category>
+<description>&lt;p&gt;In one of the first simulated runs, an agent put together the evidence for a review, correctly left a finding open and then deleted the package.&lt;/p&gt;
+&lt;p&gt;That’s the package I’d want to see. If the records don’t show who authorized the tester, I need to know which record to ask for.&lt;/p&gt;
+&lt;p&gt;The next round spelled out when to keep a package. It also gave two simulated teams a command to preview, validate and package their records. Between them, they got the right result in six of six runs, up from two of six. I can’t tell how much credit to give the command. Both teams got the new instructions at the same time.&lt;/p&gt;
+&lt;p&gt;The more interesting comparison was Lattice. The command couldn’t read its records, so the agents still had to assemble the package by hand. This time &lt;a href=&quot;https://github.com/zrack/agent_delegation_control_plane/blob/main/docs/SIMULATED_PILOT_RESULTS.md&quot;&gt;all three runs&lt;/a&gt; returned the open finding and explained why it was open.&lt;/p&gt;
+&lt;p&gt;I’d like to try those instructions with a second source of records before writing another adapter.&lt;/p&gt;
+</description></item>
+<item><title>What happens to the wall when the nearest options expire?</title><link>https://wallofmaybe.com/field-notes/gamma-walls-and-expiration/</link><guid isPermaLink="true">https://wallofmaybe.com/field-notes/gamma-walls-and-expiration/</guid>
+<pubDate>Wed, 30 Dec 2026 17:58:55 GMT</pubDate>
+<category>GEX Terminal</category>
+<description>&lt;p&gt;If a chart marks a price where an options model puts a lot of gamma exposure, I’d like to know how much of that wall depends on the options about to expire.&lt;/p&gt;
+&lt;p&gt;The tempting comparison is today’s chart beside tomorrow’s. By tomorrow the market may have moved, and I’ve changed two things I wanted to look at separately.&lt;/p&gt;
+&lt;p&gt;The &lt;a href=&quot;https://github.com/zrack/gex-terminal/pull/77&quot;&gt;Wind Tunnel comparison&lt;/a&gt; keeps the starting price fixed. Each of three models picks its walls from the same snapshot, then does it again with the nearest expiration removed. I can see whether a model picks a different strike even though the market hasn’t moved a tick.&lt;/p&gt;
+&lt;p&gt;The offline checks reproduced the saved comparisons. They didn’t tell me whether a wall that survives that exercise is any more useful in a replay. I’d mark the levels before advancing the session and compare the decision I’d make with the chart against the one I’d make from price alone.&lt;/p&gt;
+</description></item>
+<item><title>Did I take the same trade twice?</title><link>https://wallofmaybe.com/field-notes/same-trade-twice/</link><guid isPermaLink="true">https://wallofmaybe.com/field-notes/same-trade-twice/</guid>
+<pubDate>Wed, 30 Dec 2026 17:58:55 GMT</pubDate>
+<category>PnL Playbook</category>
+<description>&lt;p&gt;Suppose I bought the same futures contract in two accounts a second apart. I’d want those fills side by side. If I bought it twice in one account, which of those two fills belongs beside the one in the other account?&lt;/p&gt;
+&lt;p&gt;PnL Playbook starts with a closed trade and looks for trades in the same session, in the same contract and on the same side. It puts the closest entry times first. I still have to pick the trade in each account. Close the comparison and the journal forgets the pairing.&lt;/p&gt;
+&lt;p&gt;I want the journal to remember a different kind of match. If I import a fill from a file and Tradovate sends it again, I only traded once. The read-only sync tests used simulated broker records to check that overlap, including what happens when the fees arrive later.&lt;/p&gt;
+&lt;p&gt;Before I’d rely on the sync, I’d compare a session against the broker statement. I’d start with a trade that filled in pieces and check that every fill showed up once and the charges added up.&lt;/p&gt;
+</description></item>
 <item><title>Could I replay a Wi-Fi outage?</title><link>https://wallofmaybe.com/field-notes/replaying-a-wifi-outage/</link><guid isPermaLink="true">https://wallofmaybe.com/field-notes/replaying-a-wifi-outage/</guid>
 <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
 <category>House as Code</category><category>ReplayCase</category>
