@@ -4,6 +4,16 @@
 <title>Wall of Maybe · Field notes</title><link>https://wallofmaybe.com/field-notes/</link>
 <atom:link href="https://wallofmaybe.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Scott Zeitner’s experiments, questions and observations.</description><language>en-us</language>
+<item><title>Can an application score 100 and still need review?</title><link>https://wallofmaybe.com/field-notes/a-health-score-of-100/</link><guid isPermaLink="true">https://wallofmaybe.com/field-notes/a-health-score-of-100/</guid>
+<pubDate>Wed, 30 Dec 2026 19:45:37 GMT</pubDate>
+<category>Application Technology Health</category>
+<description>&lt;p&gt;Two applications scored 100 for technology health in a simulated portfolio of eight. When I lowered the thresholds for review, Product Catalog came off the list. Billing stayed on it.&lt;/p&gt;
+&lt;p&gt;The deployment record for Billing said the release had succeeded. It even had the service ID I was looking for. But the record named a different ServiceNow instance than the one that supplied the map of Billing’s production environment.&lt;/p&gt;
+&lt;p&gt;If I’d stopped at the service ID, I’d have credited Billing with a successful deployment. I could still score the software I’d assessed. I just couldn’t tell from that record whether it was the software running in production.&lt;/p&gt;
+&lt;p&gt;Application Technology Health keeps those two judgments separate. Billing scored 100 for health and zero for confidence in the deployment evidence. Product Catalog’s record matched, but it was more than a week old. Under the rules for this test, that cut the record’s contribution from 40 points to 20, leaving Product Catalog with 80 confidence points out of 100.&lt;/p&gt;
+&lt;p&gt;I lowered the minimum confidence score from 85 to 80. I also reduced the percentage of components that had to be observed at runtime from 95% to 90%. Four applications needed review before the change. Two did afterward. All eight health scores stayed the same.&lt;/p&gt;
+&lt;p&gt;If I were responsible for Billing, I’d ask for a deployment record that matched the production service map. I’d also want to know how the other one got into my report.&lt;/p&gt;
+</description></item>
 <item><title>When an open finding is the right answer</title><link>https://wallofmaybe.com/field-notes/when-an-open-finding-is-right/</link><guid isPermaLink="true">https://wallofmaybe.com/field-notes/when-an-open-finding-is-right/</guid>
 <pubDate>Wed, 30 Dec 2026 17:58:55 GMT</pubDate>
 <category>Agent Delegation Control Plane</category>
